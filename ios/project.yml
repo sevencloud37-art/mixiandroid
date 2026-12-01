@@ -1,0 +1,43 @@
+name: Michi
+options:
+  bundleIdPrefix: com.luisc
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  Michi:
+    type: application
+    platform: iOS
+    sources:
+      - path: Michi
+        excludes:
+          - "Web/**"
+      - path: Michi/Web
+        type: folder
+        buildPhase: resources
+    info:
+      path: Michi/Info.plist
+      properties:
+        CFBundleDisplayName: Michi
+        CFBundleShortVersionString: "1.33"
+        CFBundleVersion: "1"
+        LSRequiresIPhoneOS: true
+        UILaunchScreen:
+          UIColorName: LaunchBg
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIRequiresFullScreen: true
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        ITSAppUsesNonExemptEncryption: false
+        NSPhotoLibraryAddUsageDescription: "O Michi salva a imagem da sua mandala nas Fotos quando você compartilha."
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.luisc.michi
+        PRODUCT_NAME: Michi
+        MARKETING_VERSION: "1.33"
+        CURRENT_PROJECT_VERSION: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
+        ENABLE_BITCODE: NO
+    scheme: {}

@@ -1,0 +1,9 @@
+<resources>
+    <!-- light theme: the web view follows the phone's light/dark setting -->
+    <style name="Theme.Michi" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/launch_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
